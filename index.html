@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TemuIn — Koordinasi Waktu Studi Tanpa Ribet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <nav class="top-nav">
+    <a href="#top" class="brand-logo">
+      <!-- Logo SVG Minimalis TemuIn (Dua Jalur Bertemu) -->
+      <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="#111827"/>
+        <path d="M9 13C13.5 13 15.5 18 18 18C20.5 18 22.5 13 27 13" stroke="#818CF8" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M9 23C13.5 23 15.5 18 18 18C20.5 18 22.5 23 27 23" stroke="#34D399" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="3.2" fill="#FB7185"/>
+      </svg>
+      <span class="brand-name">TemuIn</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#workspace">Mulai Jadwal</a>
+    </div>
+
+    <a href="#workspace" class="nav-cta">Coba Sekarang</a>
+  </nav>
+
+
+  <section class="hero-section" id="top">
+    <div class="hero-sticky">
+      <!-- Canvas animasi dot-matrix dua sisi yang menyatu saat scroll -->
+      <canvas id="dot-matrix-canvas"></canvas>
+
+      <div class="hero-content" id="hero-content">
+        <span class="hero-pill">KOORDINASI STUDI &bull; TANPA RIBET</span>
+        <h1 class="hero-title">
+          <span class="title-muted">Menyatukan</span><br />
+          Waktu Kelompokmu.
+        </h1>
+        <p class="hero-subtitle">
+          Nggak perlu lagi saling tanya "kapan kosong?" di grup chat. Masukkan jam sibuk masing-masing, TemuIn carikan waktu paling pas buat ketemu.
+        </p>
+        <div class="hero-actions">
+          <a href="#workspace" class="hero-btn-primary">
+            <span>Atur Jadwal Sekarang</span>
+            <span class="btn-glow-bar"></span>
+          </a>
+        </div>
+      </div>
+
+      
+      <div class="hero-ticker" id="cara-kerja">
+        <span>&#10022; Tanpa Login</span>
+        <span>&#9679; Fleksibel Online / Offline</span>
+        <span>&#8776; Deteksi Jam Kosong Otomatis</span>
+        <span>&#10003; Langsung Share ke Grup</span>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="workspace-section" id="workspace">
+    <div class="workspace-intro">
+      <span class="section-eyebrow-pill">MULAI KOORDINASI</span>
+      <h2 class="workspace-heading">Susun Waktu Temu Kelompok</h2>
+      <p class="workspace-sub">Cukup 3 langkah singkat untuk menemukan jadwal terbaik.</p>
+    </div>
+
+    <div class="app-shell">
+      <header class="app-header" id="app-header"></header>
+
+      <nav class="stepper" aria-label="Tahapan penjadwalan">
+        <div class="stepper-track" id="stepper-track"></div>
+        <button type="button" class="stepper-item active" data-step="1">
+          <span class="stepper-num">1</span>
+          <span>Tim</span>
+        </button>
+        <button type="button" class="stepper-item" data-step="2">
+          <span class="stepper-num">2</span>
+          <span>Jadwal</span>
+        </button>
+        <button type="button" class="stepper-item" data-step="3">
+          <span class="stepper-num">3</span>
+          <span>Hasil</span>
+        </button>
+      </nav>
+
+      <main class="app-main" id="app-main"></main>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
